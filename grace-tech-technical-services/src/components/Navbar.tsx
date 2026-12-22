@@ -70,19 +70,12 @@ export function Navbar({ onOpenBooking }: NavbarProps) {
       {/* Main Nav Bar */}
       <div className="max-w-7xl mx-auto px-3 sm:px-6 h-16 sm:h-[72px] flex items-center justify-between gap-2 sm:gap-4">
         {/* Brand Emblem */}
-        <a href="#home" className="flex items-center gap-2 sm:gap-3 group min-w-0 shrink">
-          <div className="relative w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-blue-600 to-blue-900 border border-blue-400/40 flex items-center justify-center shadow-[0_0_24px_rgba(37,99,235,0.45)] group-hover:scale-105 transition-transform shrink-0">
-            <span className="font-display font-bold text-white text-base sm:text-lg tracking-tight">GT</span>
-            <span className="absolute -bottom-1 -right-1 w-3 h-3 sm:w-3.5 sm:h-3.5 rounded-sm bg-yellow-400 border-2 border-[#050B18]" />
-          </div>
-          <div className="leading-none truncate">
-            <div className="font-display font-bold text-base sm:text-xl tracking-wide text-white flex items-center gap-0.5">
-              GRACE<span className="text-yellow-400">TECH</span>
-            </div>
-            <div className="hidden xs:block sm:block text-[9px] sm:text-[10px] tracking-[0.16em] sm:tracking-[0.2em] uppercase text-blue-300/90 mt-0.5 font-mono truncate">
-              GTTS • Dubai 1981
-            </div>
-          </div>
+        <a href="#home" className="flex items-center group shrink-0">
+          <img
+            src="/GraceTech-logo.svg"
+            alt="Grace Tech Technical Services LLC"
+            className="h-9 sm:h-11 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+          />
         </a>
 
         {/* Desktop Links */}
